@@ -6,4 +6,4 @@
     } else {
       formulario.style.display = "none";
     }
-  }
+  } 
